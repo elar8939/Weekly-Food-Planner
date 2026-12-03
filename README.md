@@ -11,8 +11,11 @@ Place RAW_recipes.csv in the same folder as app.py and prefilter.py before runni
 1. Install the libraries: pip install streamlit pandas
 2. Download RAW_recipes.csv from the Kaggle page (Food.com Recipes and Interactions).
 3. Put it in the same folder as prefilter.py and app.py.
-4. Run the pre-filter once: python prefilter.py. This creates filtered_recipes.csv. After that, you can delete the big Kaggle file if you want.
-
+4. Do this by deleting the file location and replacing that text with cmd, then hit enter.
+5. Next, in the terminal that opens, type python3 prefilter.py and hit enter.
+6. Wait for it to run and then type streamlit run app.py and hit enter.
+7. The website should now open.
+   
 ## How the Code Works
 1. Input: Editable table (st.data_editor). Rows with a date go to fridge_items. Rows with "N/A" go to pantry_items.
 2. Calendar: 7 st.columns per week, starting on this week's Monday. Food expiring within 3 days (SOON_DAYS) shows in a red st.error box. Later food shows in a green st.success box.
