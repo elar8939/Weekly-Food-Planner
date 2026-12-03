@@ -1,4 +1,4 @@
-# Weekly-Food-Planner
+# Food Waste Reducer
 MCEN 1030 Final Project – A Python-based weekly food planner designed to reduce food waste.
 
 ## Set Up
