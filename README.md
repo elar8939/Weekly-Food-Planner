@@ -13,9 +13,6 @@ Place RAW_recipes.csv in the same folder as app.py and prefilter.py before runni
 3. Put it in the same folder as prefilter.py and app.py.
 4. Run the pre-filter once: python prefilter.py. This creates filtered_recipes.csv. After that, you can delete the big Kaggle file if you want.
 
-## Run the Website
-streamlit run app.py
-
 ## How the Code Works
 1. Input: Editable table (st.data_editor). Rows with a date go to fridge_items. Rows with "N/A" go to pantry_items.
 2. Calendar: 7 st.columns per week, starting on this week's Monday. Food expiring within 3 days (SOON_DAYS) shows in a red st.error box. Later food shows in a green st.success box.
