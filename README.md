@@ -1,17 +1,17 @@
 # Food Waste Reducer
 MCEN 1030 Final Project – A Python-based weekly food planner designed to reduce food waste.
 
-## Set Up
-1. Install the libraries: pip install streamlit pandas
-2. Download RAW_recipes.csv from the Kaggle page (Food.com Recipes and Interactions).
-3. Put it in the same folder as prefilter.py and app.py.
-4. Run the pre-filter once: python prefilter.py. This creates filtered_recipes.csv. After that, you can delete the big Kaggle file if you want.
-
 ## Data Source
 Download RAW_recipes.csv from the following Kaggle dataset:
 [[Download Recipe Dataset](https://www.kaggle.com/datasets/shuyangli94/food-com-recipes-and-user-interactions/data?select=RAW_recipes.csv)
 ](https://www.kaggle.com/datasets/shuyangli94/food-com-recipes-and-user-interactions?select=RAW_recipes.csv)
 Place RAW_recipes.csv in the same folder as app.py and prefilter.py before running the code.
+
+## Set Up
+1. Install the libraries: pip install streamlit pandas
+2. Download RAW_recipes.csv from the Kaggle page (Food.com Recipes and Interactions).
+3. Put it in the same folder as prefilter.py and app.py.
+4. Run the pre-filter once: python prefilter.py. This creates filtered_recipes.csv. After that, you can delete the big Kaggle file if you want.
 
 ## Run the Website
 streamlit run app.py
