@@ -28,6 +28,5 @@ streamlit run app.py
 3. Urgency points for each fridge item a recipe uses = 7 minus days left, with a minimum of 1. Food expiring today scores 7 and food a week out scores 1. A recipe's urgency is the sum of these points.
 4. Expired food is shown on the calendar but is not used for recipe suggestions.
 
-
 Note: Streamlit re-runs this whole file from top to bottom every time
 the user changes anything on the page. That is why there is no main loop.
