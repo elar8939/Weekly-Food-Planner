@@ -16,7 +16,7 @@ Place RAW_recipes.csv in the same folder as app.py and prefilter.py before runni
     2. In the terminal:  streamlit run app.py
     3. A web page opens in your browser.
 
-The page has three parts:
+## The page has three parts:
     SECTION 1 - the user types in their food and expiration dates
     SECTION 2 - a calendar shows when each food expires (red = soon, green = later)
     SECTION 4 - recipes that use the user's food, food expiring soonest first
